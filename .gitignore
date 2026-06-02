@@ -1,0 +1,9 @@
+# Node
+node_modules/
+
+# Portable toolchain downloaded for the build (not source)
+.tools/
+*.zip
+
+# QA render artifacts (regenerated from presentation.pptx)
+slide-*.jpg

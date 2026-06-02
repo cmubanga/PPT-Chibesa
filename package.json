@@ -1,0 +1,16 @@
+{
+  "name": "sa-successful-marriages-ait",
+  "version": "1.0.0",
+  "description": "**Assignment:** Follow-up question — Successful Marriages **Big Idea:** Although South Africa registers more than 105,000 marriages a year, the unions that endure are not a matter of luck — later marriage, higher education and full legal recognition consistently set lasting marriages apart, making a single, inclusive Marriage Act the most important step toward strengthening South African families.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}
